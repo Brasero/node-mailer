@@ -1,0 +1,21 @@
+{
+  "name": "mailer-api",
+  "version": "0.0.1",
+  "description": "Personnal implementation of a mailer in node, reusable",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "nodemailer": "^4.7.0"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
