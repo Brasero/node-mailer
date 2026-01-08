@@ -1,10 +1,10 @@
 import nodemailer from "nodemailer"
-import dotenv from "dotenv";
-if (!process.env.NODE_ENV || process.env.NODE_ENV !== "production") {
- dotenv.config({
-  path: [".env", ".env.dev"]
- })
-}
+// import dotenv from "dotenv";
+// if (!process.env.NODE_ENV || process.env.NODE_ENV !== "production") {
+//  dotenv.config({
+//   path: [".env", ".env.dev"]
+//  })
+// }
 
 const {
  MAIL_HOST,

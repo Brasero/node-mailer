@@ -1,13 +1,14 @@
 import express from "express";
 import router from "./router/index.js";
 import cors from "cors"
-import dotenv from "dotenv";
 
-if (!process.env.NODE_ENV || process.env.NODE_ENV !== "production"){
- dotenv.config({
-  path: ["./.env", "./.env.dev"]
- });
-}
+// if (!process.env.NODE_ENV || process.env.NODE_ENV !== "production"){
+//  import("dotenv").then(dotenv => {
+//   dotenv.config({
+//    path: ["./.env", "./.env.dev"]
+//   });
+//  })
+// }
 
 
 const {API_PORT, API_HOST} = process.env

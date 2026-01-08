@@ -1,0 +1,5 @@
+services:
+  mailer:
+    build: .
+    ports:
+      - "2435:2435"
